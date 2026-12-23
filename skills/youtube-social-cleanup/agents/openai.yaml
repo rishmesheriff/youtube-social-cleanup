@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Social Cleanup"
+  short_description: "Review and clean YouTube comments, content and likes"
+  default_prompt: "Use $youtube-social-cleanup to review my YouTube history and show me the findings first."
