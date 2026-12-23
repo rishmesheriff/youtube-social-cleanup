@@ -6,11 +6,42 @@
 
 ![MIT License](https://img.shields.io/badge/License-MIT-149885.svg) ![Codex Agent Skill](https://img.shields.io/badge/Agent_Skill-Codex-181825.svg)
 
-**Review your digital history and remove the content you no longer want associated with your account.**
+**Scan your history for potential harm. Review the report and choose what to remove.**
 
 YouTube Social Cleanup is a free, open-source Agent Skill for Codex. It reviews your own written comments and replies, authored videos, Shorts, channel Posts, liked videos and published livestream replays for potentially offensive or socially harmful content. It applies the language model's contextual judgment and uses the platform's account controls to perform the cleanup you authorize, then reports the verification result.
 
 [Install](#installation) · [Usage](#usage) · [Video demos](#video-demos) · [Screen examples](#screen-examples) · [How it works](#how-it-works) · [Limitations](#limitations)
+
+## Scan first, then decide what to remove
+
+**A scan-only request is read-only. It produces a findings report with zero account changes.** You can use the report on its own, or authorize a separate cleanup after reviewing it.
+
+1. **Scan your chosen categories.** Give Codex a scope and request the scan report.
+
+   ```text
+   Use $youtube-social-cleanup to scan my comments, uploads, Shorts, channel posts and liked videos for potentially harmful content.
+   Show me the report with candidate IDs, dates, links, reasons and proposed actions where available.
+   Scan only. Do not remove anything.
+   ```
+
+2. **Review the findings.** The report distinguishes the following classifications.
+
+   | Classification | Examples |
+   | --- | --- |
+   | Clear match | Targeted harassment, bullying, degrading insults, identity-based slurs, threats, encouragement of violence, sexual harassment or humiliating disclosures. |
+   | Needs review | Ambiguous jokes or sarcasm, missing context, uncertain authorship or unavailable media. These await your judgment in targeted cleanup. |
+   | Keep | Respectful opinions, ordinary disagreement, constructive criticism, benign content and reporting or condemning harmful language. |
+
+3. **Approve what you want removed.** You can approve all clear matches, select specific items by their report IDs, or cancel. Ask Codex to run only the approved actions.
+
+   ```text
+   Remove only the clear matches I approved from the scan report.
+   Keep the uncertain cases pending and verify every completed action.
+   ```
+
+Approved authored comments, channel posts, videos, Shorts or replays can be deleted, and your selected video likes can be removed. Account-side deletion may be permanent, so recovery depends on the platform. Automatic targeted cleanup and complete-category cleanup require their own explicit authorization. A complete-category scan can be performed without approving deletion.
+
+See the [illustrated scan report and selective approval](#screen-examples) below.
 
 ## Video demos
 
@@ -96,6 +127,15 @@ Remove the clear matches I approved and verify each removal. Preserve the items 
 The skill asks for your scope and handling mode at the start of a new cleanup. An audit leaves account content untouched. Deleting authored content can be irreversible; the selected platform action determines the effect and available recovery. Unliking or removing a repost removes the user's own interaction.
 
 ## Screen examples
+
+### Scan report and selective approval
+
+These generated illustrations use fictional content and example counts. They demonstrate the workflow in a compatible agent host. Actual report formatting, coverage and available platform actions may vary.
+
+![Illustrative read-only scan report with zero account changes](assets/cleanup-scan-report-example.jpg)
+
+![Illustrative selected approvals and verified cleanup actions](assets/cleanup-selective-approval-example.jpg)
+
 
 These are illustrative screens with fictional content, designed to demonstrate the workflow. Labels and controls may differ in your current agent session.
 
