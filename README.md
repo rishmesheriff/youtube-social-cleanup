@@ -45,13 +45,22 @@ See the [illustrated scan report and selective approval](#screen-examples) below
 
 ## Video demos
 
-<a href="https://github.com/rishmesheriff/youtube-social-cleanup/releases/tag/v1.0.0"><img src="assets/01-scope.jpg" alt="Watch the narrated YouTube cleanup walkthrough" width="100%" /></a>
+<a href="https://youtu.be/xxtBPV-nXPI"><img src="assets/01-scope.jpg" alt="Watch the narrated YouTube cleanup walkthrough" width="100%" /></a>
+
+The full walkthrough covers installation, choosing what to scan, reviewing findings, approving changes, and verifying the result. The short introduces the workflow.
+
+| Platform | Watch |
+| --- | --- |
+| YouTube | [Full walkthrough (1:32)](https://youtu.be/xxtBPV-nXPI) · [Short (0:28)](https://www.youtube.com/shorts/sNUMaOvVxIg) |
+| TikTok | [Watch the short](https://www.tiktok.com/@zidanerishme/video/7722723285397507341) |
+| Instagram | [Watch the Reel](https://www.instagram.com/rishme_sheriff/reel/DhUWmoso6A7/) |
+| Pinterest | [Watch the video Pin](https://www.pinterest.com/pin/1019924646887927347/) |
+
+Both videos are narrated, include English captions, and use fictional examples.
 
 - [Full narrated walkthrough (MP4)](https://github.com/rishmesheriff/youtube-social-cleanup/releases/download/v1.0.0/youtube-social-cleanup-walkthrough.mp4) — installation, scope, classification, approval and verification.
 - [Vertical promotional short (MP4)](https://github.com/rishmesheriff/youtube-social-cleanup/releases/download/v1.0.0/youtube-social-cleanup-short.mp4) — a concise introduction for mobile viewers.
 - [Release and English caption files](https://github.com/rishmesheriff/youtube-social-cleanup/releases/tag/v1.0.0).
-
-The videos use illustrated examples containing fictional content. They have narration and English captions.
 
 ## What you can clean
 
